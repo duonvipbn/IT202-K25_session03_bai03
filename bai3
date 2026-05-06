@@ -1,0 +1,11 @@
+create database binggo;
+use binggo;
+
+-- Input: Bảng CUSTOMERS với hàng triệu bản ghi City, LastPurchaseDate, Status, Email, FullName
+-- OutputFullName  Email
+-- không dùng SELECT * là vì sẽ bị giống vị dụ trước học áo để vào hộp kính còn kình thì lại để vào vali lãng phsi thời gian và tài nguyên
+
+-- giải pháp dùng where chọn city là ha noi last purchasedate <=  2026-04-01 email k được null và status chỉ Active không locked
+
+SELECT FullName, Email FROM CUSTOMERS
+WHERE City = 'Hà Nội' AND LastPurchaseDate <= '2026-04-01'AND Email IS NOT NULL AND Status = 'Active';
